@@ -1,0 +1,11 @@
+{
+  "name": "job-search-kit",
+  "owner": { "name": "Job Search Kit", "email": "hello@getjobsearchkit.com" },
+  "plugins": [
+    {
+      "name": "should-i-apply",
+      "source": "./",
+      "description": "Checks a job ad against your CV before you apply: requirements met, deal-breakers quoted from the ad, and a verdict."
+    }
+  ]
+}

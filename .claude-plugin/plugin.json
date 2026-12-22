@@ -1,0 +1,9 @@
+{
+  "name": "should-i-apply",
+  "description": "Checks a job ad against your CV before you apply: requirements met, deal-breakers quoted from the ad, and a verdict.",
+  "version": "1.0.0",
+  "author": { "name": "Job Search Kit", "url": "https://getjobsearchkit.com/" },
+  "homepage": "https://getjobsearchkit.com/should-i-apply.html",
+  "license": "MIT",
+  "keywords": ["job search", "job application", "cv", "resume", "career"]
+}
