@@ -1,6 +1,9 @@
 ---
 name: should-i-apply
 description: Checks a job ad against the user's CV before they apply. Counts the hard requirements they meet, quotes deal-breakers hidden late in the ad, says whether the role manages people, and gives a verdict (apply, stretch, skip). Use when the user pastes or links a job ad and asks whether to apply, whether they're qualified, or how well they match.
+allowed-tools:
+  - Read
+  - WebFetch
 ---
 
 # Should I apply?
